@@ -14,6 +14,7 @@ Should allow the user to configure the following fields
 ## Backend
 Should handle the following functions
 * Twilio integration
+  * Includes onboard procedure that conforms to Twilio best practices
 * Authentication
 * Rate limiting
 * Scheduler
